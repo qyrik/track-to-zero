@@ -1,0 +1,1 @@
+# qyrik.github.io
