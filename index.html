@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Track to Zero — Solo VR Armored Train Survival for Meta Quest</title>
+  <meta name="description" content="Track to Zero is a solo tactile VR armored train driving and survival game for Meta Quest 3 / 3S developed by qyrik. Operate the Obriy locomotive, power dead bunkers, and survive the radioactive wasteland.">
+  <meta name="theme-color" content="#090c0f">
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="brand" href="./">
+        <img class="brand-mark" src="./favicon.svg" alt="" width="34" height="34">
+        <span>
+          Track to Zero
+          <span class="brand-sub" data-i18n="nav.sub">SOLO VR // META QUEST</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#overview" data-i18n="nav.overview">Overview</a>
+        <a href="#train" data-i18n="nav.train">Train "Obriy"</a>
+        <a href="#routes" data-i18n="nav.routes">Routes</a>
+        <a href="#support" data-i18n="nav.support">Support</a>
+        <a href="./privacy.html" data-i18n="nav.privacy">Privacy Policy</a>
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn" data-set-lang="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-set-lang="uk" aria-pressed="false">UK</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            <span data-i18n="hero.eyebrow">In Development • Native Meta Quest 3 / 3S</span>
+          </div>
+
+          <h1>
+            <span data-i18n="hero.title.pre">Your train </span><span class="hero-accent" data-i18n="hero.title.accent">"Obriy"</span><span data-i18n="hero.title.post"> is your only home in the wasteland.</span>
+          </h1>
+
+          <p class="lead" data-i18n="hero.lead">
+            A solo tactile VR armored train driving and survival simulator set in a radioactive post-apocalypse. Depart Home Depot-4 into the fog on a steam core, evolve Obriy into a diesel and atomic locomotive, tether dead bunkers with your power cable, and journey 1,000 km to the Zero Crater.
+          </p>
+
+          <div class="badge-row">
+            <span class="badge" data-i18n="hero.badge.platform">Meta Quest 3 / 3S</span>
+            <span class="badge" data-i18n="hero.badge.mode">Solo VR • Offline</span>
+            <span class="badge" data-i18n="hero.badge.fps">80 FPS Native</span>
+            <span class="badge" data-i18n="hero.badge.langs">EN / UK Localized</span>
+          </div>
+
+          <div class="cta-row">
+            <a class="btn btn-primary" href="#train" data-i18n="hero.cta.train">Explore the Train</a>
+            <a class="btn btn-secondary" href="./privacy.html" data-i18n="hero.cta.privacy">Privacy Policy</a>
+          </div>
+        </div>
+
+        <aside class="console-card" aria-label="Obriy Telemetry Console">
+          <div class="console-topbar">
+            <span data-i18n="console.title">DEPOT-4 // OBRIY TERMINAL</span>
+            <span class="console-status" data-i18n="console.status">OFFLINE • READY</span>
+          </div>
+
+          <div class="console-visual">
+            <svg viewBox="0 0 460 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Stylized schematic of the Obriy armored locomotive and CRT radar">
+              <defs>
+                <linearGradient id="fogGrad" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#19232c"/>
+                  <stop offset="100%" stop-color="#0c1116"/>
+                </linearGradient>
+                <radialGradient id="lampGlow" cx="50%" cy="50%" r="50%">
+                  <stop offset="0%" stop-color="#e59a3a" stop-opacity="0.55"/>
+                  <stop offset="100%" stop-color="#e59a3a" stop-opacity="0"/>
+                </radialGradient>
+                <radialGradient id="radarGlow" cx="50%" cy="50%" r="50%">
+                  <stop offset="0%" stop-color="#5cd48a" stop-opacity="0.22"/>
+                  <stop offset="100%" stop-color="#5cd48a" stop-opacity="0"/>
+                </radialGradient>
+              </defs>
+
+              <rect x="0" y="0" width="460" height="250" rx="10" fill="url(#fogGrad)" stroke="#25313c"/>
+
+              <!-- Horizon & fog ridges -->
+              <path d="M0 164 Q80 142 155 156 T320 148 T460 160 L460 250 L0 250 Z" fill="#10171e"/>
+              <path d="M0 184 L460 184" stroke="#293642" stroke-width="2"/>
+              <path d="M16 196 L444 196" stroke="#364655" stroke-width="2.5"/>
+              <!-- Ties -->
+              <g stroke="#26333e" stroke-width="3">
+                <line x1="34" y1="196" x2="26" y2="206"/>
+                <line x1="68" y1="196" x2="60" y2="206"/>
+                <line x1="102" y1="196" x2="94" y2="206"/>
+                <line x1="136" y1="196" x2="128" y2="206"/>
+                <line x1="170" y1="196" x2="162" y2="206"/>
+                <line x1="204" y1="196" x2="196" y2="206"/>
+                <line x1="238" y1="196" x2="230" y2="206"/>
+                <line x1="272" y1="196" x2="264" y2="206"/>
+                <line x1="306" y1="196" x2="298" y2="206"/>
+                <line x1="340" y1="196" x2="332" y2="206"/>
+                <line x1="374" y1="196" x2="366" y2="206"/>
+                <line x1="408" y1="196" x2="400" y2="206"/>
+              </g>
+
+              <!-- Headlight beam -->
+              <polygon points="292,130 458,104 458,176 292,146" fill="url(#lampGlow)"/>
+
+              <!-- Trailing living wagon -->
+              <rect x="44" y="114" width="114" height="62" rx="4" fill="#18222b" stroke="#455869" stroke-width="2"/>
+              <rect x="58" y="128" width="22" height="16" rx="2" fill="#e59a3a" fill-opacity="0.78"/>
+              <rect x="90" y="128" width="22" height="16" rx="2" fill="#e59a3a" fill-opacity="0.45"/>
+              <rect x="122" y="128" width="22" height="16" rx="2" fill="#23303c" stroke="#455869"/>
+              <line x1="158" y1="158" x2="174" y2="158" stroke="#6c7f90" stroke-width="4"/>
+
+              <!-- Obriy Locomotive -->
+              <path d="M174 104 H268 L286 122 V176 H174 Z" fill="#1d2833" stroke="#5c7286" stroke-width="2.2"/>
+              <rect x="184" y="116" width="38" height="22" rx="2" fill="#e59a3a" fill-opacity="0.88"/>
+              <rect x="232" y="120" width="36" height="14" rx="2" fill="#0f151b" stroke="#455869"/>
+              <!-- Stack / exhaust -->
+              <rect x="242" y="88" width="14" height="16" fill="#25323f" stroke="#5c7286" stroke-width="1.6"/>
+              <!-- Front ram -->
+              <polygon points="286,144 304,176 286,176" fill="#2c3a47" stroke="#e59a3a" stroke-width="1.6"/>
+              <!-- Headlight -->
+              <circle cx="288" cy="138" r="5" fill="#ffd28a"/>
+
+              <!-- Wheels -->
+              <g fill="#0d1217" stroke="#8599ab" stroke-width="2.5">
+                <circle cx="72" cy="184" r="10"/>
+                <circle cx="130" cy="184" r="10"/>
+                <circle cx="196" cy="184" r="11"/>
+                <circle cx="232" cy="184" r="11"/>
+                <circle cx="268" cy="184" r="11"/>
+              </g>
+
+              <!-- CRT Radar inset -->
+              <g transform="translate(384, 58)">
+                <circle cx="0" cy="0" r="38" fill="#0b1310" stroke="#2f4d3d" stroke-width="2"/>
+                <circle cx="0" cy="0" r="34" fill="url(#radarGlow)"/>
+                <circle cx="0" cy="0" r="24" fill="none" stroke="#244734" stroke-width="1"/>
+                <circle cx="0" cy="0" r="12" fill="none" stroke="#244734" stroke-width="1"/>
+                <line x1="-34" y1="0" x2="34" y2="0" stroke="#244734" stroke-width="1"/>
+                <line x1="0" y1="-34" x2="0" y2="34" stroke="#244734" stroke-width="1"/>
+                <path d="M0 0 L24 -22 A34 34 0 0 1 34 0 Z" fill="#5cd48a" fill-opacity="0.24"/>
+                <line x1="0" y1="0" x2="24" y2="-22" stroke="#5cd48a" stroke-width="1.8"/>
+                <circle cx="14" cy="-9" r="2.6" fill="#5cd48a"/>
+                <circle cx="-11" cy="14" r="2.2" fill="#e59a3a"/>
+              </g>
+
+              <!-- Stencil labels -->
+              <text x="20" y="32" fill="#8ea0b0" font-family="ui-monospace, Consolas, monospace" font-size="11" letter-spacing="2">SECTOR: EASTERN MAINLINE</text>
+              <text x="20" y="50" fill="#e59a3a" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.5">LOCOMOTIVE: OBRIY // 0000 KM</text>
+              <text x="20" y="232" fill="#5cd48a" font-family="ui-monospace, Consolas, monospace" font-size="10.5" letter-spacing="1.4">CAB FILTER FC-8: NOMINAL   |   RAD: 0.14 uSv/h</text>
+            </svg>
+          </div>
+
+          <div class="console-metrics">
+            <div class="metric">
+              <span class="metric-label" data-i18n="console.m1.label">Experience</span>
+              <span class="metric-value" data-i18n="console.m1.value">Solo VR</span>
+            </div>
+            <div class="metric">
+              <span class="metric-label" data-i18n="console.m2.label">Cab Controls</span>
+              <span class="metric-value" data-i18n="console.m2.value">~39 Physical</span>
+            </div>
+            <div class="metric">
+              <span class="metric-label" data-i18n="console.m3.label">Target Frame Rate</span>
+              <span class="metric-value" data-i18n="console.m3.value">80 FPS Quest 3</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="overview">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker" data-i18n="pillars.kicker">Core Gameplay</p>
+          <h2 data-i18n="pillars.title">Cozy mobile fortress meets engineering hazards</h2>
+          <p class="section-desc" data-i18n="pillars.desc">
+            Spend 70–80% of your journey aboard your train: operate a living tactile cab, maintain engine and brakes, craft gear, relax in the rain, and prepare for tense scavenging raids.
+          </p>
+        </div>
+
+        <div class="grid-2">
+          <article class="card">
+            <span class="card-tag" data-i18n="p1.tag">Tactile Cab</span>
+            <h3 data-i18n="p1.title">Hands-on VR Locomotive Controls</h3>
+            <p data-i18n="p1.desc">
+              Flip physical toggle switches, reset 6 circuit breakers, pull notched cruise-control throttle levers, engage pneumatic brakes, run wipers, drop armored shutters, and read your CRT radar.
+            </p>
+          </article>
+
+          <article class="card">
+            <span class="card-tag" data-i18n="p2.tag">Power Cable</span>
+            <h3 data-i18n="p2.title">Energize Dead Bunkers</h3>
+            <p data-i18n="p2.desc">
+              Unreel heavy power cables (Tiers 1–3) from your locomotive's generator into unpowered substations and underground bunkers to unseal blast doors and recover rare blueprints.
+            </p>
+          </article>
+
+          <article class="card">
+            <span class="card-tag" data-i18n="p3.tag">Living Wagon</span>
+            <h3 data-i18n="p3.title">A Mobile Base on Rails</h3>
+            <p data-i18n="p3.desc">
+              Walk freely into your attached utility wagon equipped with a workbench press, armored lead currency safe, protected loot locker, decontamination shower, save bed, and cassette deck.
+            </p>
+          </article>
+
+          <article class="card">
+            <span class="card-tag" data-i18n="p4.tag">Focused Survival</span>
+            <h3 data-i18n="p4.title">Clear in 2 Minutes, Deep for 50+ Hours</h3>
+            <p data-i18n="p4.desc">
+              Color-coded green, yellow, and red analog gauges, immediate audio-visual feedback, and zero tedious micromanagement—purpose-built from the ground up for standalone solo VR.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="train">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker" data-i18n="train.kicker">Locomotive Evolution</p>
+          <h2 data-i18n="train.title">Three Power Cores of "Obriy"</h2>
+          <p class="section-desc" data-i18n="train.desc">
+            Upgrade your locomotive at Home Depot-4 and switch freely between unlocked power configurations before every expedition.
+          </p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card">
+            <span class="card-tag" data-i18n="t1.tag">Stage 1 • Starter</span>
+            <h3 data-i18n="t1.title">Steam "Obriy"</h3>
+            <p data-i18n="t1.desc">
+              Hands-on firebox mechanics running on coal, wood, and water. Cheap to maintain and ideal for early salvage runs and resource gathering.
+            </p>
+            <ul class="spec-list">
+              <li data-i18n="t1.s1">Top Speed: 45–50 km/h</li>
+              <li data-i18n="t1.s2">Power Cable: Tier 1 (Tier 2 overdrive)</li>
+              <li data-i18n="t1.s3">Cab Radiation Shielding: 25%</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <span class="card-tag" data-i18n="t2.tag">Stage 2 • Mid-Game</span>
+            <h3 data-i18n="t2.title">Diesel "Obriy"</h3>
+            <p data-i18n="t2.desc">
+              Key-ignition start, notched cruise control, pneumatic brakes, armored window shutters, and a front ram for industrial zones and storms.
+            </p>
+            <ul class="spec-list">
+              <li data-i18n="t2.s1">Top Speed: 75–80 km/h</li>
+              <li data-i18n="t2.s2">Power Cable: Tier 1–2 (Onboard Gen)</li>
+              <li data-i18n="t2.s3">Cab Radiation Shielding: 65%</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <span class="card-tag" data-i18n="t3.tag">Stage 3 • End-Game</span>
+            <h3 data-i18n="t3.title">Atomic "Obriy"</h3>
+            <p data-i18n="t3.desc">
+              A mobile nuclear powerhouse featuring a 4-lever reactor console and capped AZ-5 scram button, built for Red Zone expeditions and Point Zero.
+            </p>
+            <ul class="spec-list">
+              <li data-i18n="t3.s1">Top Speed: 100–110 km/h</li>
+              <li data-i18n="t3.s2">Power Cable: Tier 3 (High Voltage)</li>
+              <li data-i18n="t3.s3">Cab Radiation Shielding: 95–100%</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="routes">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker" data-i18n="routes.kicker">Depot-4 Route Selector</p>
+          <h2 data-i18n="routes.title">Five Expedition Modes — From Hardcore to Chill</h2>
+          <p class="section-desc" data-i18n="routes.desc">
+            Pick your risk profile and mood at the depot gate before every run along the Eastern Mainline.
+          </p>
+        </div>
+
+        <div class="routes-list">
+          <div class="route-item">
+            <div class="route-pill"><span class="dot dot-green" aria-hidden="true"></span><span data-i18n="r1.name">Green Line</span></div>
+            <p class="route-text" data-i18n="r1.desc">Calm ~15–20 km loop. Quiet fuel stops and old depots with low radiation—ideal for learning the cab and resupplying.</p>
+          </div>
+          <div class="route-item">
+            <div class="route-pill"><span class="dot dot-yellow" aria-hidden="true"></span><span data-i18n="r2.name">Yellow Line</span></div>
+            <p class="route-text" data-i18n="r2.desc">~30–40 km loop. Industrial zones, substations, Tier 1–2 bunkers, dense fog, and steady lead salvage.</p>
+          </div>
+          <div class="route-item">
+            <div class="route-pill"><span class="dot dot-red" aria-hidden="true"></span><span data-i18n="r3.name">Red Line</span></div>
+            <p class="route-text" data-i18n="r3.desc">Hardcore ~50–60 km loop. Tunnels, heavy radiation, storms, Tier 2–3 bunkers, and high-tier blueprints.</p>
+          </div>
+          <div class="route-item">
+            <div class="route-pill"><span class="dot dot-amber" aria-hidden="true"></span><span data-i18n="r4.name">Endless Mainline</span></div>
+            <p class="route-text" data-i18n="r4.desc">No distance cap: biomes, weather, and hazards scale with mileage, and a physical "Return to Depot" toggle routes you home anytime.</p>
+          </div>
+          <div class="route-item">
+            <div class="route-pill"><span class="dot dot-blue" aria-hidden="true"></span><span data-i18n="r5.name">Blue Bypass (Chill)</span></div>
+            <p class="route-text" data-i18n="r5.desc">Atmospheric relax mode: hazards, breakdowns, and enemies disabled, infinite fuel—put on a cassette tape and cruise through the rain.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker" data-i18n="specs.kicker">Technical Details</p>
+          <h2 data-i18n="specs.title">Engineered for Standalone VR</h2>
+        </div>
+
+        <div class="specs-grid">
+          <div class="spec-box">
+            <div class="spec-box-label" data-i18n="sp1.label">Target Platform</div>
+            <div class="spec-box-value" data-i18n="sp1.value">Meta Quest 3 / 3S (OpenXR)</div>
+          </div>
+          <div class="spec-box">
+            <div class="spec-box-label" data-i18n="sp2.label">Network & Privacy</div>
+            <div class="spec-box-value" data-i18n="sp2.value">100% Offline • Zero Tracking</div>
+          </div>
+          <div class="spec-box">
+            <div class="spec-box-label" data-i18n="sp3.label">Save Data</div>
+            <div class="spec-box-value" data-i18n="sp3.value">Stored Locally on Headset</div>
+          </div>
+          <div class="spec-box">
+            <div class="spec-box-label" data-i18n="sp4.label">Languages</div>
+            <div class="spec-box-value" data-i18n="sp4.value">English + Ukrainian</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="support">
+      <div class="container">
+        <div class="support-box">
+          <div>
+            <h2 data-i18n="support.title">Support, Feedback & Privacy</h2>
+            <p data-i18n="support.desc">
+              Found a bug, have questions about Meta Quest support, or want to review how Track to Zero handles your data? Visit our support page or read our Privacy Policy.
+            </p>
+          </div>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="https://github.com/YarikQuotes/track-to-zero/issues" rel="noopener noreferrer" data-i18n="support.btn.issues">Contact Support (GitHub)</a>
+            <!-- OPTIONAL: To add a public support email privately later, uncomment the line below and replace with your email:
+            <a class="btn btn-secondary" href="mailto:YOUR_SUPPORT_EMAIL">Email Support</a>
+            -->
+            <a class="btn btn-secondary" href="./privacy.html" data-i18n="support.btn.privacy">Read Privacy Policy</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span data-i18n="footer.copy">© 2026 qyrik. All rights reserved.</span>
+      <div class="footer-links">
+        <a href="./" data-i18n="footer.home">Home</a>
+        <a href="./privacy.html" data-i18n="footer.privacy">Privacy Policy</a>
+        <a href="https://github.com/YarikQuotes/track-to-zero/issues" rel="noopener noreferrer" data-i18n="footer.support">Support</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./i18n.js" defer></script>
+</body>
+</html>
