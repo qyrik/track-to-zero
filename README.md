@@ -1,6 +1,6 @@
 # Track to Zero — Official Website & Privacy Policy
 
-Static website and Meta Horizon Store Privacy Policy for **Track to Zero** (Solo VR armored train survival game for Meta Quest 3 / 3S), developed by **qyrik**.
+Static website and Meta Horizon Store Privacy Policy for **Track to Zero** (Solo VR armored train survival game for Meta Quest 3 / 3S), developed by **qyrikVR**.
 
 ## Live Pages
 - Home: `https://qyrik.github.io/track-to-zero/`
